@@ -6,7 +6,8 @@ Made for the WQV-10; it also covers the WQV-3, WQV-1 and WQV-2.
 **Tested on real hardware:** a WQV-10 with a PAD-5 adapter on Windows 11. The other watches and adapters have only
 been tested against simulated ones, so reports are welcome.
 
-Start it with `dist\WristCameraLink.exe` (see [Building it](#building-it) if you do not have that file). **Try it with a pretend watch** shows how it works without any hardware.
+Download `WristCameraLink.exe` from the [Releases page](../../releases/latest) and run it; there is nothing to install.
+Windows may warn that the publisher is unknown, because the file is not signed. **Try it with a pretend watch** shows how it works without any hardware.
 
 ## You need an infrared adapter
 
@@ -55,4 +56,4 @@ The last line runs the app from source. `.venv\Scripts\python -m pytest` runs th
 
 ## Licence
 
-MIT. See `LICENSE`.
+MIT. See `LICENSE`. The ready-made .exe also contains other software, listed in `EXE_LICENSES.txt`.
