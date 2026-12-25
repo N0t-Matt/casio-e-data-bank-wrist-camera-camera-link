@@ -1,0 +1,4 @@
+pyserial
+pyusb
+libusb-package
+pillow
